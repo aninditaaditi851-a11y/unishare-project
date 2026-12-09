@@ -1,22 +1,100 @@
-UniShare - Project Setup
+# UniShare 🎓
 
-Folder structure:
-- frontend: React + Vite website
-- backend: Node.js + Express API
+### A Student Resource Sharing Platform
 
-Run backend (Terminal 1):
-1. Open the backend folder in VS Code terminal.
-2. Run: npm install
-3. Run: node server.js
+UniShare is a web-based platform designed to help university students share, borrow, and manage academic resources within their campus community.
 
-Run frontend (Terminal 2):
-1. Open the frontend folder in a second terminal.
-2. Run: npm install
-3. Run: npm run dev
+## ✨ Features
 
-Open the localhost URL shown by Vite (usually http://localhost:5173).
-Keep both terminals running. Make sure MySQL is running and the database/table structure
-used by your project exists before testing registration and login.
+- **User Authentication:** Student registration and login.
+- **Resource Listings:** Add and manage academic resources.
+- **Browse & Search:** Explore available resources by category.
+- **Borrow Requests:** Send and cancel borrowing requests.
+- **Request Management:** Accept or reject incoming requests.
+- **Notifications:** Receive updates about request activities.
+- **Chat System:** Communicate with other students.
+- **Borrowing Fee:** Support for free and paid resource listings.
 
-Theme: Burgundy & Champagne with Light/Dark appearance toggle.
-The application name and main folder name are UniShare.
+## 🛠️ Technologies Used
+
+**Frontend**
+- React.js
+- Vite
+- CSS
+
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MySQL
+
+## 📁 Project Structure
+
+```text
+UniShare/
+├── frontend/
+│   └── React + Vite application
+└── backend/
+    ├── server.js
+    ├── db.js
+    └── chatRoutes.js
+```
+
+## 🚀 Installation & Setup
+
+### Prerequisites
+- Node.js and npm
+- MySQL
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/aditi-suchona/unishare-project.git
+cd unishare-project
+```
+
+### 2. Setup Backend
+
+```bash
+cd backend
+npm install
+node server.js
+```
+
+The backend runs on:
+
+`http://localhost:5000`
+
+### 3. Setup Frontend
+
+Open a second terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the localhost URL displayed by Vite in your browser.
+
+### 4. Database Configuration
+
+- Start your MySQL server.
+- Create the required database: `unishare_db`.
+- Configure the database connection in `backend/db.js`.
+- Make sure all required tables are created before using the application.
+
+## 🎯 Project Goal
+
+UniShare aims to build a collaborative university community where students can easily access, share, and reuse academic resources.
+
+## 👩‍💻 Developer
+
+Developed as a university academic project.
+
+---
+
+**UniShare — Share Resources, Support Students.**
+
