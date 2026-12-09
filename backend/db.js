@@ -1,18 +1,20 @@
+
 const mysql = require('mysql2');
 
 const db = mysql.createConnection({
-    host: 'localhost',
+    host: '127.0.0.1',
     user: 'root',
-    password: '', // আপনার MySQL এর পাসওয়ার্ড (না থাকলে ফাঁকা রাখুন)
-    database: 'unishare_db'
+    password: '',
+    database: 'unishare_db',
+    port: 3307
 });
 
 db.connect((err) => {
     if (err) {
-        console.error('Database connection failed: ' + err.stack);
-        return;
+        console.log('Database connection failed:', err.message);
+    } else {
+        console.log('Connected to MySQL Database.');
     }
-    console.log('Connected to MySQL Database successfully!');
 });
 
 module.exports = db;
